@@ -44,6 +44,7 @@ REPOS = {
     "cosmic-session": "cosmic-session",
     "cosmic-settings": "cosmic-settings",
     "cosmic-settings-daemon": "cosmic-settings-daemon",
+    "cosmic-sound-theme": "cosmic-sound-theme",
     "cosmic-store": "cosmic-store",
     "cosmic-term": "cosmic-term",
     "cosmic-viewer": "cosmic-viewer",
